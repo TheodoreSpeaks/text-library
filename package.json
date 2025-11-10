@@ -1,0 +1,39 @@
+{
+  "name": "@text-library/sms-agent",
+  "version": "0.1.0",
+  "description": "Framework-agnostic TypeScript library for connecting SMS to AI agents via Twilio",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "sms-agent": "dist/cli/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "sms",
+    "twilio",
+    "ai",
+    "agents",
+    "drizzle",
+    "typescript",
+    "framework-agnostic"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "twilio": "^5.3.5",
+    "zod": "^3.23.8"
+  },
+  "peerDependencies": {
+    "drizzle-orm": "^0.36.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "drizzle-kit": "^0.28.1",
+    "drizzle-orm": "^0.36.0",
+    "typescript": "^5.7.2"
+  }
+}
